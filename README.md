@@ -120,3 +120,10 @@ FactoryMind/
 See [demo guide](docs/DEMO_GUIDE.md) for the recommended 2–3 minute recording. Create a repository under your GitHub account, push the extracted source, and provide the repository and demonstration video links in the submission email. Do not upload runtime SQLite files or credentials.
 
 The companion narrated API walkthrough (provided separately) uses captured HTTP execution results. See `docs/example_demo_trace.json`, `docs/example_factory_paused.usda` and `docs/TEST_RESULTS.txt`. The build environment could not reach the local server through its separate browser, so the browser rendering requires a local visual check before submission; the actual HTTP workflow and JavaScript syntax were verified.
+
+
+## Public demo deployment
+
+[Deploy to Render](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fchandu-4e4%2FFactoryMind-AI)
+
+The repository contains a free-tier `render.yaml` configuration and `hosted.py` entry point. The public demo runs the same agents and dashboard as the local app. It uses an in-memory SQLite database for synthetic incidents, so hosted history resets when the service restarts. Public visitors share one simulation instance. No physical machines are connected.
