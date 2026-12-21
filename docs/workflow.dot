@@ -1,0 +1,20 @@
+digraph workflow {
+ graph [bgcolor="#0B1420",pad=.35,rankdir=TB,nodesep=.38,ranksep=.46,label="FACTORYMIND  /  EVENT WORKFLOW",labelloc=t,fontname="DejaVu Sans",fontsize=20,fontcolor="#DCECF4"];
+ node [shape=box,style="rounded,filled",fillcolor="#172D3C",color="#426376",fontcolor="#E5F1F6",fontname="DejaVu Sans",fontsize=11,margin=".18,.10"];
+ edge [color="#92ACBD",fontcolor="#DCECF4",fontname="DejaVu Sans",fontsize=10,arrowsize=.7];
+ start [label="Select machine + fault scenario",fillcolor="#19382D",color="#76C686"];
+ sample [label="Simulator sends 5 readings"];
+ mon [label="Monitoring: anomaly list + severity"];
+ pred [label="Prediction: trend, time to threshold, SOP references"];
+ dec [label="Decision: proposed action + approval requirement"];
+ gate [label="Critical or imminent?",shape=diamond,style=filled,fillcolor="#3F3222",color="#E3AC62"];
+ ticket [label="Warning → inspection ticket\nHealthy → continue monitoring"];
+ approval [label="Supervisor approves?",shape=diamond,style=filled,fillcolor="#3F3222",color="#E3AC62"];
+ exec [label="Execute simulated pause\nMachine state = PAUSED",fillcolor="#19382D",color="#76C686"];
+ reject [label="Reject; critical state retained"];
+ audit [label="Write audit record; dashboard and USD snapshot reflect state",fillcolor="#19382D",color="#76C686"];
+ start->sample->mon->pred->dec->gate;
+ gate->ticket [label=" No"];gate->approval [label=" Yes"];
+ approval->exec [label=" Approve"];approval->reject [label=" Reject"];
+ ticket->audit;exec->audit;reject->audit;
+}

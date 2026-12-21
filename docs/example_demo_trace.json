@@ -1,0 +1,1092 @@
+{
+  "initial": {
+    "minute": 0,
+    "machines": [
+      {
+        "id": "M-01",
+        "name": "CNC milling",
+        "line": "LINE A",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-01",
+          "minute": 0,
+          "temperature": 57.7,
+          "vibration": 1.7,
+          "rpm": 1190
+        },
+        "history": [
+          {
+            "machine": "M-01",
+            "minute": -5,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -4,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": -3,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          },
+          {
+            "machine": "M-01",
+            "minute": -2,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -1,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": 0,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          }
+        ],
+        "pos": [
+          -5,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-02",
+        "name": "Robot assembly",
+        "line": "LINE A",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-02",
+          "minute": 0,
+          "temperature": 61.7,
+          "vibration": 2.1,
+          "rpm": 1310
+        },
+        "history": [
+          {
+            "machine": "M-02",
+            "minute": -5,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -4,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": -3,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          },
+          {
+            "machine": "M-02",
+            "minute": -2,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -1,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": 0,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-03",
+        "name": "Quality inspection",
+        "line": "LINE B",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-03",
+          "minute": 0,
+          "temperature": 53.7,
+          "vibration": 1.3,
+          "rpm": 1090
+        },
+        "history": [
+          {
+            "machine": "M-03",
+            "minute": -5,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -4,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": -3,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          },
+          {
+            "machine": "M-03",
+            "minute": -2,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -1,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": 0,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          }
+        ],
+        "pos": [
+          5,
+          0,
+          -2
+        ]
+      }
+    ],
+    "case": null,
+    "memory": [],
+    "scenarios": {
+      "normal": "Normal operation",
+      "overheat": "Thermal overload",
+      "vibration": "Bearing vibration",
+      "warning": "Cooling warning",
+      "combined": "Combined fault"
+    },
+    "mode": "SIMULATION"
+  },
+  "pending": {
+    "minute": 5,
+    "machines": [
+      {
+        "id": "M-01",
+        "name": "CNC milling",
+        "line": "LINE A",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-01",
+          "minute": 0,
+          "temperature": 57.7,
+          "vibration": 1.7,
+          "rpm": 1190
+        },
+        "history": [
+          {
+            "machine": "M-01",
+            "minute": -5,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -4,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": -3,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          },
+          {
+            "machine": "M-01",
+            "minute": -2,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -1,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": 0,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          }
+        ],
+        "pos": [
+          -5,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-02",
+        "name": "Robot assembly",
+        "line": "LINE A",
+        "state": "CRITICAL",
+        "reading": {
+          "machine": "M-02",
+          "minute": 5,
+          "temperature": 94.0,
+          "vibration": 3.1,
+          "rpm": 1420
+        },
+        "history": [
+          {
+            "machine": "M-02",
+            "minute": -5,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -4,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": -3,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          },
+          {
+            "machine": "M-02",
+            "minute": -2,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -1,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": 0,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          },
+          {
+            "machine": "M-02",
+            "minute": 1,
+            "temperature": 68.2,
+            "vibration": 2.3,
+            "rpm": 1332
+          },
+          {
+            "machine": "M-02",
+            "minute": 2,
+            "temperature": 74.6,
+            "vibration": 2.5,
+            "rpm": 1354
+          },
+          {
+            "machine": "M-02",
+            "minute": 3,
+            "temperature": 81.1,
+            "vibration": 2.7,
+            "rpm": 1376
+          },
+          {
+            "machine": "M-02",
+            "minute": 4,
+            "temperature": 87.5,
+            "vibration": 2.9,
+            "rpm": 1398
+          },
+          {
+            "machine": "M-02",
+            "minute": 5,
+            "temperature": 94.0,
+            "vibration": 3.1,
+            "rpm": 1420
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-03",
+        "name": "Quality inspection",
+        "line": "LINE B",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-03",
+          "minute": 0,
+          "temperature": 53.7,
+          "vibration": 1.3,
+          "rpm": 1090
+        },
+        "history": [
+          {
+            "machine": "M-03",
+            "minute": -5,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -4,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": -3,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          },
+          {
+            "machine": "M-03",
+            "minute": -2,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -1,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": 0,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          }
+        ],
+        "pos": [
+          5,
+          0,
+          -2
+        ]
+      }
+    ],
+    "case": {
+      "id": "4d92aed94820",
+      "machine": "M-02",
+      "scenario": "overheat",
+      "created": "2026-12-21T06:55:36+00:00",
+      "reading": {
+        "machine": "M-02",
+        "minute": 5,
+        "temperature": 94.0,
+        "vibration": 3.1,
+        "rpm": 1420
+      },
+      "monitoring": {
+        "severity": "critical",
+        "anomalies": [
+          {
+            "metric": "temperature",
+            "value": 94.0,
+            "warning": 75,
+            "critical": 90,
+            "severity": "critical"
+          }
+        ],
+        "summary": "1 threshold breach(es): temperature."
+      },
+      "prediction": {
+        "risk": "high",
+        "forecasts": [
+          {
+            "metric": "temperature",
+            "slope": 6.45,
+            "minutes_to_critical": 0,
+            "forecast_5min": 126.2
+          },
+          {
+            "metric": "vibration",
+            "slope": 0.2,
+            "minutes_to_critical": 19.5,
+            "forecast_5min": 4.1
+          },
+          {
+            "metric": "rpm",
+            "slope": 22.0,
+            "minutes_to_critical": 19.5,
+            "forecast_5min": 1530.0
+          }
+        ],
+        "sources": [
+          {
+            "id": "SOP-01",
+            "title": "Thermal anomaly",
+            "text": "High temperature or overheating: inspect cooling and lubrication. If critical, pause the simulated machine after supervisor approval.",
+            "terms": "temperature thermal heat overheating cooling lubrication"
+          }
+        ],
+        "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature.",
+        "method": "Linear trend extrapolation; risk category is a heuristic, not a probability."
+      },
+      "decision": {
+        "action": "PAUSE_SIMULATED_MACHINE",
+        "requires_approval": true,
+        "rationale": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause.",
+        "source_ids": [
+          "SOP-01"
+        ],
+        "prior_incidents": 0,
+        "advisor": {
+          "mode": "offline",
+          "text": null
+        },
+        "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+      },
+      "status": "PENDING_APPROVAL",
+      "trace": [
+        {
+          "sequence": 1,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Simulator",
+          "receiver": "Monitoring",
+          "type": "sensor.batch",
+          "payload": {
+            "latest": {
+              "machine": "M-02",
+              "minute": 5,
+              "temperature": 94.0,
+              "vibration": 3.1,
+              "rpm": 1420
+            },
+            "samples": 5
+          },
+          "summary": "5 simulated sensor samples delivered."
+        },
+        {
+          "sequence": 2,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Monitoring",
+          "receiver": "Predictive intelligence",
+          "type": "monitoring.result",
+          "payload": {
+            "severity": "critical",
+            "anomalies": [
+              {
+                "metric": "temperature",
+                "value": 94.0,
+                "warning": 75,
+                "critical": 90,
+                "severity": "critical"
+              }
+            ],
+            "summary": "1 threshold breach(es): temperature."
+          },
+          "summary": "1 threshold breach(es): temperature."
+        },
+        {
+          "sequence": 3,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Predictive intelligence",
+          "receiver": "Decision-making",
+          "type": "prediction.result",
+          "payload": {
+            "risk": "high",
+            "forecasts": [
+              {
+                "metric": "temperature",
+                "slope": 6.45,
+                "minutes_to_critical": 0,
+                "forecast_5min": 126.2
+              },
+              {
+                "metric": "vibration",
+                "slope": 0.2,
+                "minutes_to_critical": 19.5,
+                "forecast_5min": 4.1
+              },
+              {
+                "metric": "rpm",
+                "slope": 22.0,
+                "minutes_to_critical": 19.5,
+                "forecast_5min": 1530.0
+              }
+            ],
+            "sources": [
+              {
+                "id": "SOP-01",
+                "title": "Thermal anomaly",
+                "text": "High temperature or overheating: inspect cooling and lubrication. If critical, pause the simulated machine after supervisor approval.",
+                "terms": "temperature thermal heat overheating cooling lubrication"
+              }
+            ],
+            "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature.",
+            "method": "Linear trend extrapolation; risk category is a heuristic, not a probability."
+          },
+          "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature."
+        },
+        {
+          "sequence": 4,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Decision-making",
+          "receiver": "Execution & orchestration",
+          "type": "decision.proposal",
+          "payload": {
+            "action": "PAUSE_SIMULATED_MACHINE",
+            "requires_approval": true,
+            "rationale": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause.",
+            "source_ids": [
+              "SOP-01"
+            ],
+            "prior_incidents": 0,
+            "advisor": {
+              "mode": "offline",
+              "text": null
+            },
+            "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+          },
+          "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+        },
+        {
+          "sequence": 5,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Execution & orchestration",
+          "receiver": "Human supervisor",
+          "type": "approval.requested",
+          "payload": {
+            "action": "PAUSE_SIMULATED_MACHINE"
+          },
+          "summary": "Critical action blocked until supervisor approval."
+        }
+      ]
+    },
+    "memory": [
+      {
+        "id": "4d92aed94820",
+        "machine": "M-02",
+        "scenario": "overheat",
+        "severity": "critical",
+        "status": "PENDING_APPROVAL",
+        "action": "PAUSE_SIMULATED_MACHINE",
+        "created": "2026-12-21T06:55:36+00:00"
+      }
+    ],
+    "scenarios": {
+      "normal": "Normal operation",
+      "overheat": "Thermal overload",
+      "vibration": "Bearing vibration",
+      "warning": "Cooling warning",
+      "combined": "Combined fault"
+    },
+    "mode": "SIMULATION"
+  },
+  "approved": {
+    "minute": 5,
+    "machines": [
+      {
+        "id": "M-01",
+        "name": "CNC milling",
+        "line": "LINE A",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-01",
+          "minute": 0,
+          "temperature": 57.7,
+          "vibration": 1.7,
+          "rpm": 1190
+        },
+        "history": [
+          {
+            "machine": "M-01",
+            "minute": -5,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -4,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": -3,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          },
+          {
+            "machine": "M-01",
+            "minute": -2,
+            "temperature": 58.0,
+            "vibration": 1.8,
+            "rpm": 1200
+          },
+          {
+            "machine": "M-01",
+            "minute": -1,
+            "temperature": 58.3,
+            "vibration": 1.9,
+            "rpm": 1210
+          },
+          {
+            "machine": "M-01",
+            "minute": 0,
+            "temperature": 57.7,
+            "vibration": 1.7,
+            "rpm": 1190
+          }
+        ],
+        "pos": [
+          -5,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-02",
+        "name": "Robot assembly",
+        "line": "LINE A",
+        "state": "PAUSED",
+        "reading": {
+          "machine": "M-02",
+          "minute": 5,
+          "temperature": 94.0,
+          "vibration": 3.1,
+          "rpm": 1420
+        },
+        "history": [
+          {
+            "machine": "M-02",
+            "minute": -5,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -4,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": -3,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          },
+          {
+            "machine": "M-02",
+            "minute": -2,
+            "temperature": 62.0,
+            "vibration": 2.2,
+            "rpm": 1320
+          },
+          {
+            "machine": "M-02",
+            "minute": -1,
+            "temperature": 62.3,
+            "vibration": 2.3,
+            "rpm": 1330
+          },
+          {
+            "machine": "M-02",
+            "minute": 0,
+            "temperature": 61.7,
+            "vibration": 2.1,
+            "rpm": 1310
+          },
+          {
+            "machine": "M-02",
+            "minute": 1,
+            "temperature": 68.2,
+            "vibration": 2.3,
+            "rpm": 1332
+          },
+          {
+            "machine": "M-02",
+            "minute": 2,
+            "temperature": 74.6,
+            "vibration": 2.5,
+            "rpm": 1354
+          },
+          {
+            "machine": "M-02",
+            "minute": 3,
+            "temperature": 81.1,
+            "vibration": 2.7,
+            "rpm": 1376
+          },
+          {
+            "machine": "M-02",
+            "minute": 4,
+            "temperature": 87.5,
+            "vibration": 2.9,
+            "rpm": 1398
+          },
+          {
+            "machine": "M-02",
+            "minute": 5,
+            "temperature": 94.0,
+            "vibration": 3.1,
+            "rpm": 1420
+          }
+        ],
+        "pos": [
+          0,
+          0,
+          -2
+        ]
+      },
+      {
+        "id": "M-03",
+        "name": "Quality inspection",
+        "line": "LINE B",
+        "state": "NORMAL",
+        "reading": {
+          "machine": "M-03",
+          "minute": 0,
+          "temperature": 53.7,
+          "vibration": 1.3,
+          "rpm": 1090
+        },
+        "history": [
+          {
+            "machine": "M-03",
+            "minute": -5,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -4,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": -3,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          },
+          {
+            "machine": "M-03",
+            "minute": -2,
+            "temperature": 54.0,
+            "vibration": 1.4,
+            "rpm": 1100
+          },
+          {
+            "machine": "M-03",
+            "minute": -1,
+            "temperature": 54.3,
+            "vibration": 1.5,
+            "rpm": 1110
+          },
+          {
+            "machine": "M-03",
+            "minute": 0,
+            "temperature": 53.7,
+            "vibration": 1.3,
+            "rpm": 1090
+          }
+        ],
+        "pos": [
+          5,
+          0,
+          -2
+        ]
+      }
+    ],
+    "case": {
+      "id": "4d92aed94820",
+      "machine": "M-02",
+      "scenario": "overheat",
+      "created": "2026-12-21T06:55:36+00:00",
+      "reading": {
+        "machine": "M-02",
+        "minute": 5,
+        "temperature": 94.0,
+        "vibration": 3.1,
+        "rpm": 1420
+      },
+      "monitoring": {
+        "severity": "critical",
+        "anomalies": [
+          {
+            "metric": "temperature",
+            "value": 94.0,
+            "warning": 75,
+            "critical": 90,
+            "severity": "critical"
+          }
+        ],
+        "summary": "1 threshold breach(es): temperature."
+      },
+      "prediction": {
+        "risk": "high",
+        "forecasts": [
+          {
+            "metric": "temperature",
+            "slope": 6.45,
+            "minutes_to_critical": 0,
+            "forecast_5min": 126.2
+          },
+          {
+            "metric": "vibration",
+            "slope": 0.2,
+            "minutes_to_critical": 19.5,
+            "forecast_5min": 4.1
+          },
+          {
+            "metric": "rpm",
+            "slope": 22.0,
+            "minutes_to_critical": 19.5,
+            "forecast_5min": 1530.0
+          }
+        ],
+        "sources": [
+          {
+            "id": "SOP-01",
+            "title": "Thermal anomaly",
+            "text": "High temperature or overheating: inspect cooling and lubrication. If critical, pause the simulated machine after supervisor approval.",
+            "terms": "temperature thermal heat overheating cooling lubrication"
+          }
+        ],
+        "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature.",
+        "method": "Linear trend extrapolation; risk category is a heuristic, not a probability."
+      },
+      "decision": {
+        "action": "PAUSE_SIMULATED_MACHINE",
+        "requires_approval": true,
+        "rationale": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause.",
+        "source_ids": [
+          "SOP-01"
+        ],
+        "prior_incidents": 0,
+        "advisor": {
+          "mode": "offline",
+          "text": null
+        },
+        "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+      },
+      "status": "EXECUTED",
+      "trace": [
+        {
+          "sequence": 1,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Simulator",
+          "receiver": "Monitoring",
+          "type": "sensor.batch",
+          "payload": {
+            "latest": {
+              "machine": "M-02",
+              "minute": 5,
+              "temperature": 94.0,
+              "vibration": 3.1,
+              "rpm": 1420
+            },
+            "samples": 5
+          },
+          "summary": "5 simulated sensor samples delivered."
+        },
+        {
+          "sequence": 2,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Monitoring",
+          "receiver": "Predictive intelligence",
+          "type": "monitoring.result",
+          "payload": {
+            "severity": "critical",
+            "anomalies": [
+              {
+                "metric": "temperature",
+                "value": 94.0,
+                "warning": 75,
+                "critical": 90,
+                "severity": "critical"
+              }
+            ],
+            "summary": "1 threshold breach(es): temperature."
+          },
+          "summary": "1 threshold breach(es): temperature."
+        },
+        {
+          "sequence": 3,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Predictive intelligence",
+          "receiver": "Decision-making",
+          "type": "prediction.result",
+          "payload": {
+            "risk": "high",
+            "forecasts": [
+              {
+                "metric": "temperature",
+                "slope": 6.45,
+                "minutes_to_critical": 0,
+                "forecast_5min": 126.2
+              },
+              {
+                "metric": "vibration",
+                "slope": 0.2,
+                "minutes_to_critical": 19.5,
+                "forecast_5min": 4.1
+              },
+              {
+                "metric": "rpm",
+                "slope": 22.0,
+                "minutes_to_critical": 19.5,
+                "forecast_5min": 1530.0
+              }
+            ],
+            "sources": [
+              {
+                "id": "SOP-01",
+                "title": "Thermal anomaly",
+                "text": "High temperature or overheating: inspect cooling and lubrication. If critical, pause the simulated machine after supervisor approval.",
+                "terms": "temperature thermal heat overheating cooling lubrication"
+              }
+            ],
+            "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature.",
+            "method": "Linear trend extrapolation; risk category is a heuristic, not a probability."
+          },
+          "summary": "High maintenance priority. Critical threshold reached or projected within 5 simulated minutes: temperature."
+        },
+        {
+          "sequence": 4,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Decision-making",
+          "receiver": "Execution & orchestration",
+          "type": "decision.proposal",
+          "payload": {
+            "action": "PAUSE_SIMULATED_MACHINE",
+            "requires_approval": true,
+            "rationale": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause.",
+            "source_ids": [
+              "SOP-01"
+            ],
+            "prior_incidents": 0,
+            "advisor": {
+              "mode": "offline",
+              "text": null
+            },
+            "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+          },
+          "summary": "Critical sensor breach or imminent threshold crossing. Supervisor approval is required before a simulated pause."
+        },
+        {
+          "sequence": 5,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Execution & orchestration",
+          "receiver": "Human supervisor",
+          "type": "approval.requested",
+          "payload": {
+            "action": "PAUSE_SIMULATED_MACHINE"
+          },
+          "summary": "Critical action blocked until supervisor approval."
+        },
+        {
+          "sequence": 6,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Human supervisor",
+          "receiver": "Execution & orchestration",
+          "type": "approval.granted",
+          "payload": {},
+          "summary": "Supervisor approved the simulated pause."
+        },
+        {
+          "sequence": 7,
+          "time": "2026-12-21T06:55:36+00:00",
+          "sender": "Execution & orchestration",
+          "receiver": "Digital twin",
+          "type": "action.executed",
+          "payload": {
+            "machine": "M-02",
+            "state": "PAUSED"
+          },
+          "summary": "Simulated machine paused; no physical equipment connected."
+        }
+      ]
+    },
+    "memory": [
+      {
+        "id": "4d92aed94820",
+        "machine": "M-02",
+        "scenario": "overheat",
+        "severity": "critical",
+        "status": "EXECUTED",
+        "action": "PAUSE_SIMULATED_MACHINE",
+        "created": "2026-12-21T06:55:36+00:00"
+      }
+    ],
+    "scenarios": {
+      "normal": "Normal operation",
+      "overheat": "Thermal overload",
+      "vibration": "Bearing vibration",
+      "warning": "Cooling warning",
+      "combined": "Combined fault"
+    },
+    "mode": "SIMULATION"
+  }
+}

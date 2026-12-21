@@ -1,0 +1,22 @@
+test_end_to_end_api (test_engine.APITests.test_end_to_end_api) ... ok
+test_approval (test_engine.EngineTests.test_approval) ... ok
+test_combined (test_engine.EngineTests.test_combined) ... ok
+test_export (test_engine.EngineTests.test_export) ... ok
+test_forecast (test_engine.EngineTests.test_forecast) ... ok
+test_gate (test_engine.EngineTests.test_gate) ... ok
+test_memory (test_engine.EngineTests.test_memory) ... ok
+test_nim_fallback (test_engine.EngineTests.test_nim_fallback) ... ok
+test_nim_mock (test_engine.EngineTests.test_nim_mock) ... ok
+test_normal (test_engine.EngineTests.test_normal) ... ok
+test_overheat (test_engine.EngineTests.test_overheat) ... ok
+test_persist_across_restart (test_engine.EngineTests.test_persist_across_restart) ... ok
+test_rejection (test_engine.EngineTests.test_rejection) ... ok
+test_reset_cancel (test_engine.EngineTests.test_reset_cancel) ... ok
+test_trace (test_engine.EngineTests.test_trace) ... ok
+test_vibration (test_engine.EngineTests.test_vibration) ... ok
+test_warning (test_engine.EngineTests.test_warning) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.537s
+
+OK

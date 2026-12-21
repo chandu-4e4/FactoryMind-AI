@@ -1,0 +1,22 @@
+digraph architecture {
+ graph [bgcolor="#0B1420",pad=.35,rankdir=TB,splines=ortho,nodesep=.45,ranksep=.62,label="FACTORYMIND  /  SYSTEM ARCHITECTURE",labelloc=t,fontname="DejaVu Sans",fontsize=20,fontcolor="#DCECF4"];
+ node [shape=box,style="rounded,filled",fillcolor="#172D3C",color="#426376",fontcolor="#E5F1F6",fontname="DejaVu Sans",fontsize=11,margin=".22,.13"];
+ edge [color="#7AA9BD",arrowsize=.7,fontcolor="#A0BAC9",fontname="DejaVu Sans",fontsize=10];
+ simulator [label="Machine simulator\n5 sensor readings per scenario",fillcolor="#19382D",color="#76C686"];
+ monitoring [label="Monitoring agent\nThreshold detection"];
+ prediction [label="Predictive intelligence agent\nTrend + maintenance risk"];
+ decision [label="Decision-making agent\nDeterministic policy"];
+ orchestration [label="Execution & orchestration agent\nTyped messages + approval gate",fillcolor="#19382D",color="#76C686"];
+ memory [label="SQLite\nIncident memory"];
+ kb [label="Local SOP knowledge base\nKeyword retrieval"];
+ nim [label="Optional NVIDIA NIM / Nemotron\nAdvisory rationale only",style="rounded,dashed,filled",fillcolor="#242C3D",color="#8597B8"];
+ human [label="Human supervisor\nApprove / reject",fillcolor="#3F3222",color="#E3AC62"];
+ dashboard [label="Browser control room\n3D preview + telemetry + trace"];
+ usd [label="OpenUSD .usda snapshot\nMachine state & beacon color"];
+ omni [label="NVIDIA Omniverse / Isaac Sim\nProposed native integration",style="rounded,dashed,filled",fillcolor="#242C3D",color="#8597B8"];
+ simulator->monitoring->prediction->decision->orchestration;
+ kb->prediction; memory->decision; decision->nim [style=dashed,dir=both,constraint=false];
+ orchestration->human [dir=both]; orchestration->memory [constraint=false];
+ orchestration->dashboard; orchestration->usd; usd->omni [style=dashed];
+ {rank=same;prediction;kb}; {rank=same;decision;nim;memory}; {rank=same;orchestration;human}; {rank=same;dashboard;usd}
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FactoryMind | Operations</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><div class="mark"><span></span><span></span><span></span></div><div><strong>FactoryMind<span class="brand-accent">.</span></strong><small>INTELLIGENT MANUFACTURING</small></div></div><div class="head-right"><span class="pill"><i></i> Offline-capable simulation</span><span class="clock" id="clock">SIM +00m</span><button id="reset" class="quiet">Reset simulation</button></div></header>
+<main>
+<div class="hero"><div><div class="eyebrow">FACTORY / OPERATIONS CENTER</div><h1>Smart factory control room</h1><p>Monitor equipment, investigate faults and coordinate maintenance.</p></div><a class="button secondary" href="/api/twin.usda" download>↓ Export OpenUSD</a></div>
+<div class="metrics">
+<div class="metric"><div>Equipment online</div><strong id="online">3<span>/3</span></strong><small>Simulated machines</small></div>
+<div class="metric"><div>Active abnormalities</div><strong id="alerts" class="amber">0</strong><small id="alertText">All systems normal</small></div>
+<div class="metric"><div>Pending approvals</div><strong id="pending">0</strong><small>Human-in-the-loop</small></div>
+<div class="metric"><div>Orchestrated incidents</div><strong id="count">0</strong><small>SQLite incident memory</small></div>
+</div>
+<div class="layout">
+<section class="panel twin"><div class="panel-heading"><div><div class="eyebrow">DIGITAL TWIN</div><h2>Production floor</h2></div><span class="pill compact"><i></i> State synchronized</span></div><div class="canvas-wrap"><canvas id="factory" aria-label="Interactive 3D factory preview; drag to orbit"></canvas><div class="canvas-info"><span>◈ Browser 3D preview</span><span>Drag to orbit · Scroll to zoom</span></div><div class="legend"><span><i class="normal"></i>Normal</span><span><i class="warning"></i>Warning</span><span><i class="critical"></i>Critical</span><span><i class="paused"></i>Paused</span></div></div><div id="machines" class="machine-list"></div></section>
+<section class="panel controls"><div class="panel-heading"><div><div class="eyebrow">SIMULATION</div><h2>Inject a scenario</h2></div><span class="tiny">5 min / run</span></div>
+<label for="machine">Target machine</label><select id="machine"></select><label for="scenario">Operating scenario</label><select id="scenario"><option value="overheat">Thermal overload</option><option value="vibration">Bearing vibration</option><option value="warning">Cooling warning</option><option value="combined">Combined fault</option><option value="normal">Normal operation</option></select>
+<button id="run" class="primary">▶ Run agent workflow</button><div id="error" role="alert"></div><hr><div class="section-sub"><h3>Decision &amp; approval</h3><span id="caseBadge" class="status normal">Awaiting run</span></div>
+<div id="decision"><div class="empty"><div class="empty-icon">◎</div><strong>No active incident</strong><p>Run a scenario to see the AI agents analyze readings and recommend the next action.</p></div></div>
+<div id="approveButtons" hidden><button id="approve" class="primary">Approve simulated pause</button><button id="reject" class="secondary">Reject action</button></div></section>
+<section class="panel workflow"><div class="panel-heading"><div><div class="eyebrow">ORCHESTRATION</div><h2>Agent collaboration</h2></div><span class="tiny" id="traceCount">0 messages</span></div><div id="agentSteps" class="agent-steps"></div><div class="trace-header"><h3>Message trace</h3><span class="tiny">Select a message to inspect evidence</span></div><div id="trace" class="trace"><div class="empty small">Waiting for telemetry</div></div></section>
+<section class="panel telemetry"><div class="panel-heading"><div><div class="eyebrow">TELEMETRY</div><h2>Sensor trends</h2></div><span id="trendMachine" class="tiny">M-01</span></div><div id="sensorCards" class="sensor-cards"></div><canvas id="trend" aria-label="Temperature and vibration history"></canvas><div class="chart-key"><span><i style="background:#ffb66d"></i>Temperature °C</span><span><i style="background:#76c8ee"></i>Vibration mm/s</span></div><div class="section-sub"><h3>Predicted maintenance</h3><span id="risk" class="status normal">No analysis</span></div><div id="forecast" class="forecast">Run a scenario to generate a trend-based forecast.</div><div id="sources" class="sources"></div></section>
+<section class="panel memory"><div class="panel-heading"><div><div class="eyebrow">PERSISTENT AUDIT</div><h2>Incident memory</h2></div><span class="tiny">Last 15 workflows</span></div><div class="table-wrap"><table><thead><tr><th>Incident</th><th>Machine</th><th>Scenario</th><th>Action</th><th>Outcome</th></tr></thead><tbody id="memory"></tbody></table></div></section>
+</div>
+<footer>FactoryMind · Simulation only. No physical equipment is connected. <span>OpenUSD snapshot export · Optional NVIDIA NIM advisory</span></footer>
+</main><script src="/app.js"></script>
+</body></html>
