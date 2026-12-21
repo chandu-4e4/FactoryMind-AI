@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: factorymind-ai
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall -q factorymind run.py hosted.py
+    startCommand: python hosted.py
+    healthCheckPath: /api/health
